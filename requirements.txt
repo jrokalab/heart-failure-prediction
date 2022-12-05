@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+jupyter
+
+# Optional: used for one automated EDA cell in classification.ipynb.
+# pandas-profiling is now distributed as ydata-profiling; install if you want
+# that cell to run, otherwise it can be skipped.
+# ydata-profiling
